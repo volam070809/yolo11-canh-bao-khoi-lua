@@ -6,12 +6,12 @@
 
 ## Mục lục
 
-- [Giới thiệu](#-giới-thiệu)
-- [Cấu trúc dự án](#-cấu-trúc-dự-án)
-- [Cài đặt](#-cài-đặt)
-- [Dataset](#-dataset)
-- [Cách sử dụng](#-cách-sử-dụng)
-- [Kết quả](#-kết-quả)
+- [Giới thiệu](#giới-thiệu)
+- [Cấu trúc dự án](#cấu-trúc-dự-án)
+- [Cài đặt](#cài-đặt)
+- [Dataset](#dataset)
+- [Cách sử dụng](#cách-sử-dụng)
+- [Kết quả](#kết-quả)
 
 ---
 
