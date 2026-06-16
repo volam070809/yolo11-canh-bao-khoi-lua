@@ -1,4 +1,4 @@
-# YOLO11 - Hệ Thống Nhận Diện Khói và Lửa
+# YOLO11 - Hệ Thống Nhận Diện Khói và Lửa- Nhóm 2 Ca 1 DEEP LEARNING
 
 > Huấn luyện và triển khai mô hình Deep Learning nhận diện khói và lửa cảnh báo cháy sớm sử dụng YOLO11.
 
